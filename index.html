@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>AUTO PARKING PRO</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="menu" class="scr on"><h1>AUTO<span>PARKING PRO</span></h1><div id="stat"></div>
+<nav><button data-go="play">PLAY</button><button data-go="levels">LEVELS</button><button data-go="garage">GARAGE</button><button data-go="settings">SETTINGS</button><button id="snd">SOUND ON</button></nav></div>
+<div id="levels" class="scr"><h2>LEVELS</h2><div id="lvgrid"></div><button data-go="menu">BACK</button></div>
+<div id="garage" class="scr"><h2>GARAGE</h2><div id="ginfo"></div><div class="row"><button id="gp">◀</button><button id="gn">▶</button></div><div id="colors"></div><button id="gbuy"></button><button data-go="menu">BACK</button></div>
+<div id="settings" class="scr"><h2>SETTINGS</h2>
+<label>Graphics Quality<select id="s_gfx"><option value="low">Low (FPS)</option><option value="high">High</option></select></label>
+<label>Sound Volume<input id="s_vol" type="range" min="0" max="1" step=".05"></label>
+<label>Music Volume<input id="s_mus" type="range" min="0" max="1" step=".05"></label>
+<label>Control Sensitivity<input id="s_sens" type="range" min=".5" max="1.5" step=".1"></label>
+<label>Camera Sensitivity<input id="s_cam" type="range" min=".5" max="1.5" step=".1"></label>
+<button id="reset">RESET PROGRESS</button><button data-go="menu">BACK</button></div>
+<div id="hud" class="scr">
+<div class="top"><span id="hlv"></span><span id="htime"></span><span id="hhit"></span><button id="cam">📷</button><button id="pbtn">⏸</button></div>
+<div id="ind"><span id="arrow">▲</span> <b id="dist"></b><div id="itxt"></div></div>
+<div id="flash"></div>
+<div class="bl"><div id="wheel"><i></i></div></div>
+<div class="bc"><div id="spd">0</div><small>KM/H</small><div class="bar"><i id="sbar"></i></div>
+<div class="gears"><button id="gD" class="dn">D</button><button id="gR">R</button></div>
+<div class="gears"><button id="hand">HANDBRAKE</button><button id="horn">🔊</button></div></div>
+<div class="br"><button id="brk">BRAKE</button><button id="gas">GAS</button></div></div>
+<div id="pause" class="ov"><h2>PAUSED</h2><button data-act="resume">RESUME</button><button data-act="retry">RETRY</button><button data-act="menu">MAIN MENU</button></div>
+<div id="result" class="ov"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="storage.js"></script><script src="cars.js"></script><script src="levels.js"></script>
+<script src="physics.js"></script><script src="game.js"></script><script src="ui.js"></script>
+</body></html>
